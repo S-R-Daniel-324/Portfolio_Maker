@@ -1,0 +1,12 @@
+{
+    "cSpell.words": [
+        "dotenv",
+        "ইমপোর্ট"
+    ],
+    "mdb.presetConnections": [
+        {
+            "name": "Preset Connection",
+            "connectionString": "mongodb://localhost:27017"
+        }
+    ]
+}
